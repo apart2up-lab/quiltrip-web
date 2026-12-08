@@ -151,7 +151,7 @@ function render() {
   });
   const view = $("#view");
   const id = arg ? decodeURIComponent(arg) : null;
-  const pages = { map: viewMap, trips: viewTrips, trip: viewTrip, home: viewHome, cities: viewCities, extremes: viewExtremes, extreme: viewExtreme, log: viewLog, settings: viewSettings };
+  const pages = { map: viewMap, trips: viewTrips, trip: viewTrip, home: viewHome, cities: viewCities, extremes: viewExtremes, extreme: viewExtreme, log: viewLog, settings: viewSettings, guide: viewGuide };
   (pages[root] ?? viewHome)(view, id);
   if (root !== "map") scrollTo(0, 0);
 }
@@ -174,8 +174,8 @@ function viewTrips(view) {
   view.innerHTML = page(`<header><div class="eyebrow">TRIPS</div><h1>旅</h1></header>
     ${installBanner()}${backupBanner()}
     <button class="primary" data-act="import">GPX を読み込む</button>
-    <p class="hint">記録アプリで書き出した GPX を選んでください。何回でも足せます。</p>
-    <div class="list" style="margin-top:14px">${list.length ? list.map(tripRow).join("") : `<div class="empty">まだ旅がありません。</div>`}</div>`);
+    <p class="hint">記録アプリで書き出した GPX を選んでください。何回でも足せます。<br><button class="text" data-go="#/guide">記録アプリの選び方と使い方</button></p>
+    <div class="list" style="margin-top:14px">${list.length ? list.map(tripRow).join("") : `<div class="empty">まだ旅がありません。<br>はじめての人は <button class="text" data-go="#/guide">使い方</button> を見てください。</div>`}</div>`);
 }
 
 function tripRow(t) {
@@ -241,7 +241,7 @@ function viewHome(view) {
     </div>
     ${recent.length ? `<div class="eyebrow">RECENT</div>${discoveryCards(recent)}<button class="text" data-go="#/log">発見の記録をすべて見る</button>` : ""}
     <button class="primary" data-act="import" style="margin-top:18px">GPX を読み込む</button>
-    <p class="hint">記録アプリで書き出した GPX を選んでください。何回でも足せます。</p>`);
+    <p class="hint">記録アプリで書き出した GPX を選んでください。何回でも足せます。<br><button class="text" data-go="#/guide">記録アプリの選び方と使い方</button></p>`);
 }
 
 function japanSvg(prefStage) {
@@ -375,17 +375,53 @@ async function viewSettings(view) {
       <button class="primary" data-act="export">記録を書き出す</button>
       <button class="secondary" data-act="restore">書き出したファイルから戻す</button></div>
     <div class="card"><h3>保存の状態</h3><p class="sub">${esc(storage)}</p></div>
-    <div class="card"><h3>使い方</h3><ol class="sub">
-      <li>GPX を書き出せる記録アプリで旅を記録する。</li>
-      <li>旅を終えたら GPX を書き出して「ファイル」に保存する。</li>
-      <li>「旅」のタブの「GPX を読み込む」で選ぶ。</li></ol>
-      <p class="sub">1つの GPX を1つの旅として数えます。点の位置はこの端末の中で計算し、外へは送りません(地図の絵を取りに行くときだけ通信します)。</p></div>
+    <div class="card"><h3>使い方</h3><p class="sub">記録アプリのおすすめと、旅を足すまでの手順。</p><button class="secondary" data-go="#/guide">使い方を見る</button></div>
     <div class="card"><h3>出典</h3><p class="sub">
       地図: <a href="https://github.com/gsi-cyberjapan/optimal_bvmap" target="_blank" rel="noopener">国土地理院最適化ベクトルタイル</a>(国土地理院)<br>
       市町村の境界・日本の端・県庁所在地などの場所: 「国土数値情報(行政区域データ)」(国土交通省)を加工して作成(CC BY 4.0)<br>
       地図の表示: MapLibre GL JS(<a href="licenses/maplibre-gl-LICENSE.txt">BSD-3-Clause</a>)、PMTiles(<a href="licenses/pmtiles-LICENSE.txt">BSD-3-Clause</a>)<br>
       書体: Zen Maru Gothic、Outfit(SIL Open Font License。<a href="licenses/ZenMaruGothic-OFL.txt">全文</a>・<a href="licenses/Outfit-OFL.txt">全文</a>)</p></div>
     <button class="danger" data-act="wipe">すべての旅を消す</button>`);
+}
+
+// ---- 使い方(記録アプリの案内) ----
+// アプリの情報は 2026-12-08 に App Store の説明から確かめた(値段・機能は変わることがある)。
+const RECORDER_APPS = [
+  {
+    name: "ルートヒストリー", url: "https://apps.apple.com/jp/app/id1473949280", tag: "おすすめ",
+    points: ["日本語", "無料(広告あり)。GPX の書き出しは無料の機能", "画面をロックしても、ほかのアプリを使っていても記録できる", "iOS 16.6 以降"],
+  },
+  {
+    name: "Open GPX Tracker", url: "https://apps.apple.com/jp/app/id984503772", tag: "広告なし",
+    points: ["英語だけ", "完全に無料(広告も課金もなし)", "画面を消したときの記録については説明がないので、はじめに短い散歩で試してください", "iOS 12 以降(古い iPhone でも使える)"],
+  },
+];
+
+function viewGuide(view) {
+  view.innerHTML = page(`<div style="position:relative;height:48px">${backBtn("#/home")}</div>
+    <header><div class="eyebrow">GUIDE</div><h1>使い方</h1>
+    <p class="sub">Quiltrip の Web 版は、旅の記録そのものは別の記録アプリにまかせます。記録アプリが書き出した GPX ファイルを読み込むと、通った市町村の得点・地図・日本の端・発見が出ます。</p></header>
+    <div class="eyebrow">1. 記録アプリを入れる</div>
+    <div class="list">${RECORDER_APPS.map((a) => `<div class="card" style="margin:0">
+      <div class="map-head"><h3>${esc(a.name)}</h3><span class="tag">${esc(a.tag)}</span></div>
+      <ul class="sub" style="padding-left:18px">${a.points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+      <a class="secondary" style="text-align:center;text-decoration:none" href="${a.url}" target="_blank" rel="noopener">App Store で見る</a></div>`).join("")}</div>
+    <p class="hint" style="text-align:left">ほかのアプリでも、GPX を書き出せて、点ごとに時刻が入っていれば使えます。値段や機能は 2026年12月に確かめたもので、変わることがあります。</p>
+    <div class="eyebrow">2. 旅を記録する</div>
+    <div class="card"><ol class="sub" style="padding-left:18px;margin:0">
+      <li>出かけるときに、記録アプリで記録を始める。</li>
+      <li>位置情報は「常に」か「使用中のみ」を許可し、「正確な位置情報」をオンにする(オフだと町の判定がずれます)。</li>
+      <li>泊まりの旅は、帰るまで記録したままでも、日ごとに分けてもかまいません。宿で止めて翌朝に始めても、同じ所にいれば泊として数えます。</li>
+      <li>帰ったら記録を止める。</li></ol></div>
+    <div class="eyebrow">3. GPX を書き出して読み込む</div>
+    <div class="card"><ol class="sub" style="padding-left:18px;margin:0">
+      <li>記録アプリでその旅のログを開き、GPX で書き出す(共有ボタンから)。</li>
+      <li>共有の画面で「"ファイル" に保存」を選ぶ。</li>
+      <li>Quiltrip の「GPX を読み込む」で、保存したファイルを選ぶ。何個かまとめて選べます。</li></ol>
+      <p class="sub">1つの GPX が1つの旅になります。同じ GPX を2回入れても、二重には数えません。「時刻のない GPX」と出たら、点の時刻を書き出さないアプリなので、別のアプリを使ってください。</p></div>
+    <div class="eyebrow">4. 記録を守る</div>
+    <div class="card"><p class="sub" style="margin:0">旅の記録はこの iPhone の中だけにあります。Safari の共有ボタン →「ホーム画面に追加」で開くと消されにくくなります。ときどき設定の「記録を書き出す」で、iCloud Drive などに保存してください。</p></div>
+    <button class="primary" data-act="import" style="margin-top:18px">GPX を読み込む</button>`);
 }
 
 // ---- 案内 ----

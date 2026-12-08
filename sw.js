@@ -1,6 +1,6 @@
 // 通信がなくても開けるように、アプリの部品を端末に置いておく。
 // 中身を変えたら VERSION を上げる(古い置き場を消して取り直す)。
-const VERSION = "2026-12-08.2";
+const VERSION = "2026-12-08.3";
 const FILES = [
   "./", "index.html", "styles.css", "app.js", "store.js", "manifest.webmanifest",
   "map.js", "vendor/maplibre-gl.js", "vendor/maplibre-gl.css", "vendor/pmtiles.js",
