@@ -1,0 +1,2101 @@
+{
+"version": "N03-2026-60m",
+"extremes": [
+{
+"id": "mainland-n",
+"layer": "mainland",
+"dir": "n",
+"name": "宗谷岬",
+"pref": "北海道",
+"city": "稚内市",
+"lat": 45.52296,
+"lon": 141.93654
+},
+{
+"id": "mainland-e",
+"layer": "mainland",
+"dir": "e",
+"name": "納沙布岬",
+"pref": "北海道",
+"city": "根室市",
+"lat": 43.38579,
+"lon": 145.81576
+},
+{
+"id": "mainland-s",
+"layer": "mainland",
+"dir": "s",
+"name": "佐多岬",
+"pref": "鹿児島県",
+"city": "南大隅町",
+"lat": 30.99427,
+"lon": 130.66047
+},
+{
+"id": "mainland-w",
+"layer": "mainland",
+"dir": "w",
+"name": "神崎鼻",
+"pref": "長崎県",
+"city": "佐世保市",
+"lat": 33.2176,
+"lon": 129.55251
+},
+{
+"id": "island-hokkaido-n",
+"layer": "island",
+"dir": "n",
+"name": "宗谷岬",
+"pref": "北海道",
+"city": "稚内市",
+"lat": 45.52296,
+"lon": 141.93654,
+"island": "hokkaido"
+},
+{
+"id": "island-hokkaido-e",
+"layer": "island",
+"dir": "e",
+"name": "納沙布岬",
+"pref": "北海道",
+"city": "根室市",
+"lat": 43.38579,
+"lon": 145.81576,
+"island": "hokkaido"
+},
+{
+"id": "island-hokkaido-s",
+"layer": "island",
+"dir": "s",
+"name": "白神岬",
+"pref": "北海道",
+"city": "松前町",
+"lat": 41.39781,
+"lon": 140.19746,
+"island": "hokkaido"
+},
+{
+"id": "island-hokkaido-w",
+"layer": "island",
+"dir": "w",
+"name": "北海道の最西端",
+"pref": "北海道",
+"city": "せたな町",
+"lat": 42.30659,
+"lon": 139.76631,
+"island": "hokkaido"
+},
+{
+"id": "island-honshu-n",
+"layer": "island",
+"dir": "n",
+"name": "大間崎",
+"pref": "青森県",
+"city": "大間町",
+"lat": 41.5465,
+"lon": 140.91358,
+"island": "honshu"
+},
+{
+"id": "island-honshu-e",
+"layer": "island",
+"dir": "e",
+"name": "魹ヶ埼",
+"pref": "岩手県",
+"city": "宮古市",
+"lat": 39.54809,
+"lon": 142.07239,
+"island": "honshu"
+},
+{
+"id": "island-honshu-s",
+"layer": "island",
+"dir": "s",
+"name": "潮岬",
+"pref": "和歌山県",
+"city": "串本町",
+"lat": 33.4346,
+"lon": 135.76169,
+"island": "honshu"
+},
+{
+"id": "island-honshu-w",
+"layer": "island",
+"dir": "w",
+"name": "毘沙ノ鼻",
+"pref": "山口県",
+"city": "下関市",
+"lat": 34.11047,
+"lon": 130.86084,
+"island": "honshu"
+},
+{
+"id": "island-kyushu-n",
+"layer": "island",
+"dir": "n",
+"name": "九州の最北端",
+"pref": "福岡県",
+"city": "北九州市",
+"lat": 33.96988,
+"lon": 131.00216,
+"island": "kyushu"
+},
+{
+"id": "island-kyushu-e",
+"layer": "island",
+"dir": "e",
+"name": "鶴御埼",
+"pref": "大分県",
+"city": "佐伯市",
+"lat": 32.93288,
+"lon": 132.08532,
+"island": "kyushu"
+},
+{
+"id": "island-kyushu-s",
+"layer": "island",
+"dir": "s",
+"name": "佐多岬",
+"pref": "鹿児島県",
+"city": "南大隅町",
+"lat": 30.99427,
+"lon": 130.66047,
+"island": "kyushu"
+},
+{
+"id": "island-kyushu-w",
+"layer": "island",
+"dir": "w",
+"name": "神崎鼻",
+"pref": "長崎県",
+"city": "佐世保市",
+"lat": 33.2176,
+"lon": 129.55251,
+"island": "kyushu"
+},
+{
+"id": "island-shikoku-n",
+"layer": "island",
+"dir": "n",
+"name": "四国の最北端",
+"pref": "香川県",
+"city": "高松市",
+"lat": 34.40033,
+"lon": 134.13634,
+"island": "shikoku"
+},
+{
+"id": "island-shikoku-e",
+"layer": "island",
+"dir": "e",
+"name": "蒲生田岬",
+"pref": "徳島県",
+"city": "阿南市",
+"lat": 33.83456,
+"lon": 134.74972,
+"island": "shikoku"
+},
+{
+"id": "island-shikoku-s",
+"layer": "island",
+"dir": "s",
+"name": "足摺岬",
+"pref": "高知県",
+"city": "土佐清水市",
+"lat": 32.72171,
+"lon": 133.00522,
+"island": "shikoku"
+},
+{
+"id": "island-shikoku-w",
+"layer": "island",
+"dir": "w",
+"name": "佐田岬",
+"pref": "愛媛県",
+"city": "伊方町",
+"lat": 33.34529,
+"lon": 132.01628,
+"island": "shikoku"
+},
+{
+"id": "pref-01-n",
+"layer": "pref",
+"dir": "n",
+"name": "北海道の最北端",
+"pref": "北海道",
+"city": "稚内市",
+"lat": 45.52296,
+"lon": 141.93654
+},
+{
+"id": "pref-01-e",
+"layer": "pref",
+"dir": "e",
+"name": "北海道の最東端",
+"pref": "北海道",
+"city": "根室市",
+"lat": 43.38579,
+"lon": 145.81576
+},
+{
+"id": "pref-01-s",
+"layer": "pref",
+"dir": "s",
+"name": "北海道の最南端",
+"pref": "北海道",
+"city": "松前町",
+"lat": 41.39781,
+"lon": 140.19746
+},
+{
+"id": "pref-01-w",
+"layer": "pref",
+"dir": "w",
+"name": "北海道の最西端",
+"pref": "北海道",
+"city": "せたな町",
+"lat": 42.30659,
+"lon": 139.76631
+},
+{
+"id": "pref-02-n",
+"layer": "pref",
+"dir": "n",
+"name": "青森県の最北端",
+"pref": "青森県",
+"city": "大間町",
+"lat": 41.5465,
+"lon": 140.91358
+},
+{
+"id": "pref-02-e",
+"layer": "pref",
+"dir": "e",
+"name": "青森県の最東端",
+"pref": "青森県",
+"city": "階上町",
+"lat": 40.45026,
+"lon": 141.68259
+},
+{
+"id": "pref-02-s",
+"layer": "pref",
+"dir": "s",
+"name": "青森県の最南端",
+"pref": "青森県",
+"city": "田子町",
+"lat": 40.21775,
+"lon": 141.01293
+},
+{
+"id": "pref-02-w",
+"layer": "pref",
+"dir": "w",
+"name": "青森県の最西端",
+"pref": "青森県",
+"city": "深浦町",
+"lat": 40.60291,
+"lon": 139.86041
+},
+{
+"id": "pref-03-n",
+"layer": "pref",
+"dir": "n",
+"name": "岩手県の最北端",
+"pref": "岩手県",
+"city": "洋野町",
+"lat": 40.45026,
+"lon": 141.68259
+},
+{
+"id": "pref-03-e",
+"layer": "pref",
+"dir": "e",
+"name": "岩手県の最東端",
+"pref": "岩手県",
+"city": "宮古市",
+"lat": 39.54809,
+"lon": 142.07239
+},
+{
+"id": "pref-03-s",
+"layer": "pref",
+"dir": "s",
+"name": "岩手県の最南端",
+"pref": "岩手県",
+"city": "一関市",
+"lat": 38.74765,
+"lon": 141.23255
+},
+{
+"id": "pref-03-w",
+"layer": "pref",
+"dir": "w",
+"name": "岩手県の最西端",
+"pref": "岩手県",
+"city": "西和賀町",
+"lat": 39.3908,
+"lon": 140.65323
+},
+{
+"id": "pref-04-n",
+"layer": "pref",
+"dir": "n",
+"name": "宮城県の最北端",
+"pref": "宮城県",
+"city": "気仙沼市",
+"lat": 39.00272,
+"lon": 141.50855
+},
+{
+"id": "pref-04-e",
+"layer": "pref",
+"dir": "e",
+"name": "宮城県の最東端",
+"pref": "宮城県",
+"city": "気仙沼市",
+"lat": 38.863,
+"lon": 141.67498
+},
+{
+"id": "pref-04-s",
+"layer": "pref",
+"dir": "s",
+"name": "宮城県の最南端",
+"pref": "宮城県",
+"city": "丸森町",
+"lat": 37.77327,
+"lon": 140.79209
+},
+{
+"id": "pref-04-w",
+"layer": "pref",
+"dir": "w",
+"name": "宮城県の最西端",
+"pref": "宮城県",
+"city": "七ヶ宿町",
+"lat": 37.98387,
+"lon": 140.275
+},
+{
+"id": "pref-05-n",
+"layer": "pref",
+"dir": "n",
+"name": "秋田県の最北端",
+"pref": "秋田県",
+"city": "小坂町",
+"lat": 40.51106,
+"lon": 140.87679
+},
+{
+"id": "pref-05-e",
+"layer": "pref",
+"dir": "e",
+"name": "秋田県の最東端",
+"pref": "秋田県",
+"city": "鹿角市",
+"lat": 40.35337,
+"lon": 140.99543
+},
+{
+"id": "pref-05-s",
+"layer": "pref",
+"dir": "s",
+"name": "秋田県の最南端",
+"pref": "秋田県",
+"city": "湯沢市",
+"lat": 38.87316,
+"lon": 140.56217
+},
+{
+"id": "pref-05-w",
+"layer": "pref",
+"dir": "w",
+"name": "秋田県の最西端",
+"pref": "秋田県",
+"city": "男鹿市",
+"lat": 39.99563,
+"lon": 139.69324
+},
+{
+"id": "pref-06-n",
+"layer": "pref",
+"dir": "n",
+"name": "山形県の最北端",
+"pref": "山形県",
+"city": "遊佐町",
+"lat": 39.1335,
+"lon": 140.06244
+},
+{
+"id": "pref-06-e",
+"layer": "pref",
+"dir": "e",
+"name": "山形県の最東端",
+"pref": "山形県",
+"city": "最上町",
+"lat": 38.76952,
+"lon": 140.64646
+},
+{
+"id": "pref-06-s",
+"layer": "pref",
+"dir": "s",
+"name": "山形県の最南端",
+"pref": "山形県",
+"city": "米沢市",
+"lat": 37.73392,
+"lon": 140.12737
+},
+{
+"id": "pref-06-w",
+"layer": "pref",
+"dir": "w",
+"name": "山形県の最西端",
+"pref": "山形県",
+"city": "鶴岡市",
+"lat": 38.55924,
+"lon": 139.5428
+},
+{
+"id": "pref-07-n",
+"layer": "pref",
+"dir": "n",
+"name": "福島県の最北端",
+"pref": "福島県",
+"city": "福島市",
+"lat": 37.97664,
+"lon": 140.28
+},
+{
+"id": "pref-07-e",
+"layer": "pref",
+"dir": "e",
+"name": "福島県の最東端",
+"pref": "福島県",
+"city": "浪江町",
+"lat": 37.48323,
+"lon": 141.04201
+},
+{
+"id": "pref-07-s",
+"layer": "pref",
+"dir": "s",
+"name": "福島県の最南端",
+"pref": "福島県",
+"city": "矢祭町",
+"lat": 36.7916,
+"lon": 140.46372
+},
+{
+"id": "pref-07-w",
+"layer": "pref",
+"dir": "w",
+"name": "福島県の最西端",
+"pref": "福島県",
+"city": "只見町",
+"lat": 37.23943,
+"lon": 139.16476
+},
+{
+"id": "pref-08-n",
+"layer": "pref",
+"dir": "n",
+"name": "茨城県の最北端",
+"pref": "茨城県",
+"city": "北茨城市",
+"lat": 36.94528,
+"lon": 140.58611
+},
+{
+"id": "pref-08-e",
+"layer": "pref",
+"dir": "e",
+"name": "茨城県の最東端",
+"pref": "茨城県",
+"city": "神栖市",
+"lat": 35.74467,
+"lon": 140.85197
+},
+{
+"id": "pref-08-s",
+"layer": "pref",
+"dir": "s",
+"name": "茨城県の最南端",
+"pref": "茨城県",
+"city": "神栖市",
+"lat": 35.73914,
+"lon": 140.83766
+},
+{
+"id": "pref-08-w",
+"layer": "pref",
+"dir": "w",
+"name": "茨城県の最西端",
+"pref": "茨城県",
+"city": "古河市",
+"lat": 36.19636,
+"lon": 139.68786
+},
+{
+"id": "pref-09-n",
+"layer": "pref",
+"dir": "n",
+"name": "栃木県の最北端",
+"pref": "栃木県",
+"city": "那須塩原市",
+"lat": 37.15498,
+"lon": 139.95262
+},
+{
+"id": "pref-09-e",
+"layer": "pref",
+"dir": "e",
+"name": "栃木県の最東端",
+"pref": "栃木県",
+"city": "那珂川町",
+"lat": 36.71266,
+"lon": 140.29216
+},
+{
+"id": "pref-09-s",
+"layer": "pref",
+"dir": "s",
+"name": "栃木県の最南端",
+"pref": "栃木県",
+"city": "栃木市",
+"lat": 36.19968,
+"lon": 139.68794
+},
+{
+"id": "pref-09-w",
+"layer": "pref",
+"dir": "w",
+"name": "栃木県の最西端",
+"pref": "栃木県",
+"city": "日光市",
+"lat": 36.6507,
+"lon": 139.32657
+},
+{
+"id": "pref-10-n",
+"layer": "pref",
+"dir": "n",
+"name": "群馬県の最北端",
+"pref": "群馬県",
+"city": "みなかみ町",
+"lat": 37.05863,
+"lon": 139.09702
+},
+{
+"id": "pref-10-e",
+"layer": "pref",
+"dir": "e",
+"name": "群馬県の最東端",
+"pref": "群馬県",
+"city": "板倉町",
+"lat": 36.21325,
+"lon": 139.66995
+},
+{
+"id": "pref-10-s",
+"layer": "pref",
+"dir": "s",
+"name": "群馬県の最南端",
+"pref": "群馬県",
+"city": "上野村",
+"lat": 35.98533,
+"lon": 138.71255
+},
+{
+"id": "pref-10-w",
+"layer": "pref",
+"dir": "w",
+"name": "群馬県の最西端",
+"pref": "群馬県",
+"city": "嬬恋村",
+"lat": 36.49058,
+"lon": 138.39713
+},
+{
+"id": "pref-11-n",
+"layer": "pref",
+"dir": "n",
+"name": "埼玉県の最北端",
+"pref": "埼玉県",
+"city": "上里町",
+"lat": 36.2834,
+"lon": 139.12966
+},
+{
+"id": "pref-11-e",
+"layer": "pref",
+"dir": "e",
+"name": "埼玉県の最東端",
+"pref": "埼玉県",
+"city": "三郷市",
+"lat": 35.86417,
+"lon": 139.90034
+},
+{
+"id": "pref-11-s",
+"layer": "pref",
+"dir": "s",
+"name": "埼玉県の最南端",
+"pref": "埼玉県",
+"city": "新座市",
+"lat": 35.75338,
+"lon": 139.54716
+},
+{
+"id": "pref-11-w",
+"layer": "pref",
+"dir": "w",
+"name": "埼玉県の最西端",
+"pref": "埼玉県",
+"city": "秩父市",
+"lat": 35.97277,
+"lon": 138.71142
+},
+{
+"id": "pref-12-n",
+"layer": "pref",
+"dir": "n",
+"name": "千葉県の最北端",
+"pref": "千葉県",
+"city": "野田市",
+"lat": 36.1041,
+"lon": 139.78678
+},
+{
+"id": "pref-12-e",
+"layer": "pref",
+"dir": "e",
+"name": "千葉県の最東端",
+"pref": "千葉県",
+"city": "銚子市",
+"lat": 35.73697,
+"lon": 140.87448
+},
+{
+"id": "pref-12-s",
+"layer": "pref",
+"dir": "s",
+"name": "千葉県の最南端",
+"pref": "千葉県",
+"city": "南房総市",
+"lat": 34.8999,
+"lon": 139.88873
+},
+{
+"id": "pref-12-w",
+"layer": "pref",
+"dir": "w",
+"name": "千葉県の最西端",
+"pref": "千葉県",
+"city": "館山市",
+"lat": 34.96535,
+"lon": 139.75345
+},
+{
+"id": "pref-13-n",
+"layer": "pref",
+"dir": "n",
+"name": "東京都の最北端",
+"pref": "東京都",
+"city": "奥多摩町",
+"lat": 35.89842,
+"lon": 139.0184
+},
+{
+"id": "pref-13-e",
+"layer": "pref",
+"dir": "e",
+"name": "東京都の最東端",
+"pref": "東京都",
+"city": "江戸川区",
+"lat": 35.69771,
+"lon": 139.91874
+},
+{
+"id": "pref-13-s",
+"layer": "pref",
+"dir": "s",
+"name": "東京都の最南端",
+"pref": "東京都",
+"city": "町田市",
+"lat": 35.50125,
+"lon": 139.47381
+},
+{
+"id": "pref-13-w",
+"layer": "pref",
+"dir": "w",
+"name": "東京都の最西端",
+"pref": "東京都",
+"city": "奥多摩町",
+"lat": 35.86016,
+"lon": 138.94287
+},
+{
+"id": "pref-14-n",
+"layer": "pref",
+"dir": "n",
+"name": "神奈川県の最北端",
+"pref": "神奈川県",
+"city": "相模原市",
+"lat": 35.6729,
+"lon": 139.13352
+},
+{
+"id": "pref-14-e",
+"layer": "pref",
+"dir": "e",
+"name": "神奈川県の最東端",
+"pref": "神奈川県",
+"city": "川崎市",
+"lat": 35.51861,
+"lon": 139.7961
+},
+{
+"id": "pref-14-s",
+"layer": "pref",
+"dir": "s",
+"name": "神奈川県の最南端",
+"pref": "神奈川県",
+"city": "三浦市",
+"lat": 35.13724,
+"lon": 139.6275
+},
+{
+"id": "pref-14-w",
+"layer": "pref",
+"dir": "w",
+"name": "神奈川県の最西端",
+"pref": "神奈川県",
+"city": "山北町",
+"lat": 35.40432,
+"lon": 138.91577
+},
+{
+"id": "pref-15-n",
+"layer": "pref",
+"dir": "n",
+"name": "新潟県の最北端",
+"pref": "新潟県",
+"city": "村上市",
+"lat": 38.55358,
+"lon": 139.54936
+},
+{
+"id": "pref-15-e",
+"layer": "pref",
+"dir": "e",
+"name": "新潟県の最東端",
+"pref": "新潟県",
+"city": "村上市",
+"lat": 38.27581,
+"lon": 139.8999
+},
+{
+"id": "pref-15-s",
+"layer": "pref",
+"dir": "s",
+"name": "新潟県の最南端",
+"pref": "新潟県",
+"city": "湯沢町",
+"lat": 36.73656,
+"lon": 138.70313
+},
+{
+"id": "pref-15-w",
+"layer": "pref",
+"dir": "w",
+"name": "新潟県の最西端",
+"pref": "新潟県",
+"city": "糸魚川市",
+"lat": 36.9798,
+"lon": 137.63498
+},
+{
+"id": "pref-16-n",
+"layer": "pref",
+"dir": "n",
+"name": "富山県の最北端",
+"pref": "富山県",
+"city": "朝日町",
+"lat": 36.97981,
+"lon": 137.63183
+},
+{
+"id": "pref-16-e",
+"layer": "pref",
+"dir": "e",
+"name": "富山県の最東端",
+"pref": "富山県",
+"city": "朝日町",
+"lat": 36.76823,
+"lon": 137.76339
+},
+{
+"id": "pref-16-s",
+"layer": "pref",
+"dir": "s",
+"name": "富山県の最南端",
+"pref": "富山県",
+"city": "南砺市",
+"lat": 36.27436,
+"lon": 136.97531
+},
+{
+"id": "pref-16-w",
+"layer": "pref",
+"dir": "w",
+"name": "富山県の最西端",
+"pref": "富山県",
+"city": "南砺市",
+"lat": 36.42333,
+"lon": 136.76853
+},
+{
+"id": "pref-17-n",
+"layer": "pref",
+"dir": "n",
+"name": "石川県の最北端",
+"pref": "石川県",
+"city": "珠洲市",
+"lat": 37.53398,
+"lon": 137.27493
+},
+{
+"id": "pref-17-e",
+"layer": "pref",
+"dir": "e",
+"name": "石川県の最東端",
+"pref": "石川県",
+"city": "珠洲市",
+"lat": 37.45257,
+"lon": 137.36142
+},
+{
+"id": "pref-17-s",
+"layer": "pref",
+"dir": "s",
+"name": "石川県の最南端",
+"pref": "石川県",
+"city": "白山市",
+"lat": 36.06723,
+"lon": 136.67424
+},
+{
+"id": "pref-17-w",
+"layer": "pref",
+"dir": "w",
+"name": "石川県の最西端",
+"pref": "石川県",
+"city": "加賀市",
+"lat": 36.2953,
+"lon": 136.24386
+},
+{
+"id": "pref-18-n",
+"layer": "pref",
+"dir": "n",
+"name": "福井県の最北端",
+"pref": "福井県",
+"city": "あわら市",
+"lat": 36.2953,
+"lon": 136.24386
+},
+{
+"id": "pref-18-e",
+"layer": "pref",
+"dir": "e",
+"name": "福井県の最東端",
+"pref": "福井県",
+"city": "大野市",
+"lat": 35.85744,
+"lon": 136.83236
+},
+{
+"id": "pref-18-s",
+"layer": "pref",
+"dir": "s",
+"name": "福井県の最南端",
+"pref": "福井県",
+"city": "おおい町",
+"lat": 35.34369,
+"lon": 135.70099
+},
+{
+"id": "pref-18-w",
+"layer": "pref",
+"dir": "w",
+"name": "福井県の最西端",
+"pref": "福井県",
+"city": "高浜町",
+"lat": 35.52373,
+"lon": 135.44934
+},
+{
+"id": "pref-19-n",
+"layer": "pref",
+"dir": "n",
+"name": "山梨県の最北端",
+"pref": "山梨県",
+"city": "北杜市",
+"lat": 35.97171,
+"lon": 138.37285
+},
+{
+"id": "pref-19-e",
+"layer": "pref",
+"dir": "e",
+"name": "山梨県の最東端",
+"pref": "山梨県",
+"city": "上野原市",
+"lat": 35.61757,
+"lon": 139.13384
+},
+{
+"id": "pref-19-s",
+"layer": "pref",
+"dir": "s",
+"name": "山梨県の最南端",
+"pref": "山梨県",
+"city": "南部町",
+"lat": 35.16838,
+"lon": 138.49149
+},
+{
+"id": "pref-19-w",
+"layer": "pref",
+"dir": "w",
+"name": "山梨県の最西端",
+"pref": "山梨県",
+"city": "南アルプス市",
+"lat": 35.71454,
+"lon": 138.18015
+},
+{
+"id": "pref-20-n",
+"layer": "pref",
+"dir": "n",
+"name": "長野県の最北端",
+"pref": "長野県",
+"city": "栄村",
+"lat": 37.03042,
+"lon": 138.52341
+},
+{
+"id": "pref-20-e",
+"layer": "pref",
+"dir": "e",
+"name": "長野県の最東端",
+"pref": "長野県",
+"city": "川上村",
+"lat": 35.93911,
+"lon": 138.73925
+},
+{
+"id": "pref-20-s",
+"layer": "pref",
+"dir": "s",
+"name": "長野県の最南端",
+"pref": "長野県",
+"city": "根羽村",
+"lat": 35.19847,
+"lon": 137.57866
+},
+{
+"id": "pref-20-w",
+"layer": "pref",
+"dir": "w",
+"name": "長野県の最西端",
+"pref": "長野県",
+"city": "王滝村",
+"lat": 35.81667,
+"lon": 137.32499
+},
+{
+"id": "pref-21-n",
+"layer": "pref",
+"dir": "n",
+"name": "岐阜県の最北端",
+"pref": "岐阜県",
+"city": "飛騨市",
+"lat": 36.46482,
+"lon": 137.27777
+},
+{
+"id": "pref-21-e",
+"layer": "pref",
+"dir": "e",
+"name": "岐阜県の最東端",
+"pref": "岐阜県",
+"city": "高山市",
+"lat": 36.30467,
+"lon": 137.65306
+},
+{
+"id": "pref-21-s",
+"layer": "pref",
+"dir": "s",
+"name": "岐阜県の最南端",
+"pref": "岐阜県",
+"city": "海津市",
+"lat": 35.13373,
+"lon": 136.66963
+},
+{
+"id": "pref-21-w",
+"layer": "pref",
+"dir": "w",
+"name": "岐阜県の最西端",
+"pref": "岐阜県",
+"city": "揖斐川町",
+"lat": 35.65375,
+"lon": 136.27633
+},
+{
+"id": "pref-22-n",
+"layer": "pref",
+"dir": "n",
+"name": "静岡県の最北端",
+"pref": "静岡県",
+"city": "静岡市",
+"lat": 35.64596,
+"lon": 138.22837
+},
+{
+"id": "pref-22-e",
+"layer": "pref",
+"dir": "e",
+"name": "静岡県の最東端",
+"pref": "静岡県",
+"city": "伊東市",
+"lat": 34.93028,
+"lon": 139.14803
+},
+{
+"id": "pref-22-s",
+"layer": "pref",
+"dir": "s",
+"name": "静岡県の最南端",
+"pref": "静岡県",
+"city": "御前崎市",
+"lat": 34.59503,
+"lon": 138.22559
+},
+{
+"id": "pref-22-w",
+"layer": "pref",
+"dir": "w",
+"name": "静岡県の最西端",
+"pref": "静岡県",
+"city": "湖西市",
+"lat": 34.74994,
+"lon": 137.47411
+},
+{
+"id": "pref-23-n",
+"layer": "pref",
+"dir": "n",
+"name": "愛知県の最北端",
+"pref": "愛知県",
+"city": "犬山市",
+"lat": 35.42478,
+"lon": 136.98848
+},
+{
+"id": "pref-23-e",
+"layer": "pref",
+"dir": "e",
+"name": "愛知県の最東端",
+"pref": "愛知県",
+"city": "豊根村",
+"lat": 35.21247,
+"lon": 137.83812
+},
+{
+"id": "pref-23-s",
+"layer": "pref",
+"dir": "s",
+"name": "愛知県の最南端",
+"pref": "愛知県",
+"city": "田原市",
+"lat": 34.57829,
+"lon": 137.03832
+},
+{
+"id": "pref-23-w",
+"layer": "pref",
+"dir": "w",
+"name": "愛知県の最西端",
+"pref": "愛知県",
+"city": "愛西市",
+"lat": 35.14208,
+"lon": 136.67105
+},
+{
+"id": "pref-24-n",
+"layer": "pref",
+"dir": "n",
+"name": "三重県の最北端",
+"pref": "三重県",
+"city": "いなべ市",
+"lat": 35.25753,
+"lon": 136.52767
+},
+{
+"id": "pref-24-e",
+"layer": "pref",
+"dir": "e",
+"name": "三重県の最東端",
+"pref": "三重県",
+"city": "鳥羽市",
+"lat": 34.41277,
+"lon": 136.92755
+},
+{
+"id": "pref-24-s",
+"layer": "pref",
+"dir": "s",
+"name": "三重県の最南端",
+"pref": "三重県",
+"city": "紀宝町",
+"lat": 33.72299,
+"lon": 135.97319
+},
+{
+"id": "pref-24-w",
+"layer": "pref",
+"dir": "w",
+"name": "三重県の最西端",
+"pref": "三重県",
+"city": "熊野市",
+"lat": 33.8623,
+"lon": 135.85325
+},
+{
+"id": "pref-25-n",
+"layer": "pref",
+"dir": "n",
+"name": "滋賀県の最北端",
+"pref": "滋賀県",
+"city": "長浜市",
+"lat": 35.70374,
+"lon": 136.17459
+},
+{
+"id": "pref-25-e",
+"layer": "pref",
+"dir": "e",
+"name": "滋賀県の最東端",
+"pref": "滋賀県",
+"city": "東近江市",
+"lat": 35.15241,
+"lon": 136.455
+},
+{
+"id": "pref-25-s",
+"layer": "pref",
+"dir": "s",
+"name": "滋賀県の最南端",
+"pref": "滋賀県",
+"city": "甲賀市",
+"lat": 34.79057,
+"lon": 136.02673
+},
+{
+"id": "pref-25-w",
+"layer": "pref",
+"dir": "w",
+"name": "滋賀県の最西端",
+"pref": "滋賀県",
+"city": "高島市",
+"lat": 35.3463,
+"lon": 135.76401
+},
+{
+"id": "pref-26-n",
+"layer": "pref",
+"dir": "n",
+"name": "京都府の最北端",
+"pref": "京都府",
+"city": "京丹後市",
+"lat": 35.77919,
+"lon": 135.22347
+},
+{
+"id": "pref-26-e",
+"layer": "pref",
+"dir": "e",
+"name": "京都府の最東端",
+"pref": "京都府",
+"city": "南山城村",
+"lat": 34.73856,
+"lon": 136.05548
+},
+{
+"id": "pref-26-s",
+"layer": "pref",
+"dir": "s",
+"name": "京都府の最南端",
+"pref": "京都府",
+"city": "木津川市",
+"lat": 34.70575,
+"lon": 135.85104
+},
+{
+"id": "pref-26-w",
+"layer": "pref",
+"dir": "w",
+"name": "京都府の最西端",
+"pref": "京都府",
+"city": "京丹後市",
+"lat": 35.58928,
+"lon": 134.85404
+},
+{
+"id": "pref-27-n",
+"layer": "pref",
+"dir": "n",
+"name": "大阪府の最北端",
+"pref": "大阪府",
+"city": "能勢町",
+"lat": 35.05126,
+"lon": 135.35234
+},
+{
+"id": "pref-27-e",
+"layer": "pref",
+"dir": "e",
+"name": "大阪府の最東端",
+"pref": "大阪府",
+"city": "枚方市",
+"lat": 34.80124,
+"lon": 135.74659
+},
+{
+"id": "pref-27-s",
+"layer": "pref",
+"dir": "s",
+"name": "大阪府の最南端",
+"pref": "大阪府",
+"city": "岬町",
+"lat": 34.27235,
+"lon": 135.13209
+},
+{
+"id": "pref-27-w",
+"layer": "pref",
+"dir": "w",
+"name": "大阪府の最西端",
+"pref": "大阪府",
+"city": "岬町",
+"lat": 34.31201,
+"lon": 135.09284
+},
+{
+"id": "pref-28-n",
+"layer": "pref",
+"dir": "n",
+"name": "兵庫県の最北端",
+"pref": "兵庫県",
+"city": "豊岡市",
+"lat": 35.67472,
+"lon": 134.76379
+},
+{
+"id": "pref-28-e",
+"layer": "pref",
+"dir": "e",
+"name": "兵庫県の最東端",
+"pref": "兵庫県",
+"city": "川西市",
+"lat": 34.92543,
+"lon": 135.46852
+},
+{
+"id": "pref-28-s",
+"layer": "pref",
+"dir": "s",
+"name": "兵庫県の最南端",
+"pref": "兵庫県",
+"city": "神戸市",
+"lat": 34.62444,
+"lon": 135.05648
+},
+{
+"id": "pref-28-w",
+"layer": "pref",
+"dir": "w",
+"name": "兵庫県の最西端",
+"pref": "兵庫県",
+"city": "上郡町",
+"lat": 34.85231,
+"lon": 134.25284
+},
+{
+"id": "pref-29-n",
+"layer": "pref",
+"dir": "n",
+"name": "奈良県の最北端",
+"pref": "奈良県",
+"city": "生駒市",
+"lat": 34.78133,
+"lon": 135.71197
+},
+{
+"id": "pref-29-e",
+"layer": "pref",
+"dir": "e",
+"name": "奈良県の最東端",
+"pref": "奈良県",
+"city": "御杖村",
+"lat": 34.49329,
+"lon": 136.22978
+},
+{
+"id": "pref-29-s",
+"layer": "pref",
+"dir": "s",
+"name": "奈良県の最南端",
+"pref": "奈良県",
+"city": "十津川村",
+"lat": 33.85896,
+"lon": 135.87217
+},
+{
+"id": "pref-29-w",
+"layer": "pref",
+"dir": "w",
+"name": "奈良県の最西端",
+"pref": "奈良県",
+"city": "野迫川村",
+"lat": 34.07538,
+"lon": 135.5397
+},
+{
+"id": "pref-30-n",
+"layer": "pref",
+"dir": "n",
+"name": "和歌山県の最北端",
+"pref": "和歌山県",
+"city": "橋本市",
+"lat": 34.38448,
+"lon": 135.61991
+},
+{
+"id": "pref-30-e",
+"layer": "pref",
+"dir": "e",
+"name": "和歌山県の最東端",
+"pref": "和歌山県",
+"city": "新宮市",
+"lat": 33.7233,
+"lon": 136.01189
+},
+{
+"id": "pref-30-s",
+"layer": "pref",
+"dir": "s",
+"name": "和歌山県の最南端",
+"pref": "和歌山県",
+"city": "串本町",
+"lat": 33.4346,
+"lon": 135.76169
+},
+{
+"id": "pref-30-w",
+"layer": "pref",
+"dir": "w",
+"name": "和歌山県の最西端",
+"pref": "和歌山県",
+"city": "日高町",
+"lat": 33.88874,
+"lon": 135.057
+},
+{
+"id": "pref-31-n",
+"layer": "pref",
+"dir": "n",
+"name": "鳥取県の最北端",
+"pref": "鳥取県",
+"city": "岩美町",
+"lat": 35.61458,
+"lon": 134.36994
+},
+{
+"id": "pref-31-e",
+"layer": "pref",
+"dir": "e",
+"name": "鳥取県の最東端",
+"pref": "鳥取県",
+"city": "若桜町",
+"lat": 35.27883,
+"lon": 134.51531
+},
+{
+"id": "pref-31-s",
+"layer": "pref",
+"dir": "s",
+"name": "鳥取県の最南端",
+"pref": "鳥取県",
+"city": "日南町",
+"lat": 35.05768,
+"lon": 133.26914
+},
+{
+"id": "pref-31-w",
+"layer": "pref",
+"dir": "w",
+"name": "鳥取県の最西端",
+"pref": "鳥取県",
+"city": "日南町",
+"lat": 35.07237,
+"lon": 133.1361
+},
+{
+"id": "pref-32-n",
+"layer": "pref",
+"dir": "n",
+"name": "島根県の最北端",
+"pref": "島根県",
+"city": "松江市",
+"lat": 35.60447,
+"lon": 133.09489
+},
+{
+"id": "pref-32-e",
+"layer": "pref",
+"dir": "e",
+"name": "島根県の最東端",
+"pref": "島根県",
+"city": "松江市",
+"lat": 35.56795,
+"lon": 133.32678
+},
+{
+"id": "pref-32-s",
+"layer": "pref",
+"dir": "s",
+"name": "島根県の最南端",
+"pref": "島根県",
+"city": "吉賀町",
+"lat": 34.30262,
+"lon": 131.83144
+},
+{
+"id": "pref-32-w",
+"layer": "pref",
+"dir": "w",
+"name": "島根県の最西端",
+"pref": "島根県",
+"city": "津和野町",
+"lat": 34.5067,
+"lon": 131.66797
+},
+{
+"id": "pref-33-n",
+"layer": "pref",
+"dir": "n",
+"name": "岡山県の最北端",
+"pref": "岡山県",
+"city": "鏡野町",
+"lat": 35.3529,
+"lon": 133.99767
+},
+{
+"id": "pref-33-e",
+"layer": "pref",
+"dir": "e",
+"name": "岡山県の最東端",
+"pref": "岡山県",
+"city": "美作市",
+"lat": 35.15862,
+"lon": 134.41316
+},
+{
+"id": "pref-33-s",
+"layer": "pref",
+"dir": "s",
+"name": "岡山県の最南端",
+"pref": "岡山県",
+"city": "倉敷市",
+"lat": 34.42929,
+"lon": 133.82124
+},
+{
+"id": "pref-33-w",
+"layer": "pref",
+"dir": "w",
+"name": "岡山県の最西端",
+"pref": "岡山県",
+"city": "新見市",
+"lat": 35.05243,
+"lon": 133.26693
+},
+{
+"id": "pref-34-n",
+"layer": "pref",
+"dir": "n",
+"name": "広島県の最北端",
+"pref": "広島県",
+"city": "庄原市",
+"lat": 35.10568,
+"lon": 132.88856
+},
+{
+"id": "pref-34-e",
+"layer": "pref",
+"dir": "e",
+"name": "広島県の最東端",
+"pref": "広島県",
+"city": "福山市",
+"lat": 34.5001,
+"lon": 133.45639
+},
+{
+"id": "pref-34-s",
+"layer": "pref",
+"dir": "s",
+"name": "広島県の最南端",
+"pref": "広島県",
+"city": "呉市",
+"lat": 34.19385,
+"lon": 132.53824
+},
+{
+"id": "pref-34-w",
+"layer": "pref",
+"dir": "w",
+"name": "広島県の最西端",
+"pref": "広島県",
+"city": "廿日市市",
+"lat": 34.50126,
+"lon": 132.03645
+},
+{
+"id": "pref-35-n",
+"layer": "pref",
+"dir": "n",
+"name": "山口県の最北端",
+"pref": "山口県",
+"city": "萩市",
+"lat": 34.68104,
+"lon": 131.69062
+},
+{
+"id": "pref-35-e",
+"layer": "pref",
+"dir": "e",
+"name": "山口県の最東端",
+"pref": "山口県",
+"city": "岩国市",
+"lat": 34.15811,
+"lon": 132.25238
+},
+{
+"id": "pref-35-s",
+"layer": "pref",
+"dir": "s",
+"name": "山口県の最南端",
+"pref": "山口県",
+"city": "上関町",
+"lat": 33.8318,
+"lon": 132.13994
+},
+{
+"id": "pref-35-w",
+"layer": "pref",
+"dir": "w",
+"name": "山口県の最西端",
+"pref": "山口県",
+"city": "下関市",
+"lat": 34.11047,
+"lon": 130.86084
+},
+{
+"id": "pref-36-n",
+"layer": "pref",
+"dir": "n",
+"name": "徳島県の最北端",
+"pref": "徳島県",
+"city": "鳴門市",
+"lat": 34.23985,
+"lon": 134.5861
+},
+{
+"id": "pref-36-e",
+"layer": "pref",
+"dir": "e",
+"name": "徳島県の最東端",
+"pref": "徳島県",
+"city": "阿南市",
+"lat": 33.83456,
+"lon": 134.74972
+},
+{
+"id": "pref-36-s",
+"layer": "pref",
+"dir": "s",
+"name": "徳島県の最南端",
+"pref": "徳島県",
+"city": "海陽町",
+"lat": 33.54561,
+"lon": 134.31404
+},
+{
+"id": "pref-36-w",
+"layer": "pref",
+"dir": "w",
+"name": "徳島県の最西端",
+"pref": "徳島県",
+"city": "三好市",
+"lat": 33.88181,
+"lon": 133.66075
+},
+{
+"id": "pref-37-n",
+"layer": "pref",
+"dir": "n",
+"name": "香川県の最北端",
+"pref": "香川県",
+"city": "高松市",
+"lat": 34.40033,
+"lon": 134.13634
+},
+{
+"id": "pref-37-e",
+"layer": "pref",
+"dir": "e",
+"name": "香川県の最東端",
+"pref": "香川県",
+"city": "東かがわ市",
+"lat": 34.19981,
+"lon": 134.4407
+},
+{
+"id": "pref-37-s",
+"layer": "pref",
+"dir": "s",
+"name": "香川県の最南端",
+"pref": "香川県",
+"city": "観音寺市",
+"lat": 34.01232,
+"lon": 133.68685
+},
+{
+"id": "pref-37-w",
+"layer": "pref",
+"dir": "w",
+"name": "香川県の最西端",
+"pref": "香川県",
+"city": "三豊市",
+"lat": 34.26144,
+"lon": 133.55714
+},
+{
+"id": "pref-38-n",
+"layer": "pref",
+"dir": "n",
+"name": "愛媛県の最北端",
+"pref": "愛媛県",
+"city": "今治市",
+"lat": 34.14204,
+"lon": 132.94159
+},
+{
+"id": "pref-38-e",
+"layer": "pref",
+"dir": "e",
+"name": "愛媛県の最東端",
+"pref": "愛媛県",
+"city": "四国中央市",
+"lat": 33.94784,
+"lon": 133.69263
+},
+{
+"id": "pref-38-s",
+"layer": "pref",
+"dir": "s",
+"name": "愛媛県の最南端",
+"pref": "愛媛県",
+"city": "愛南町",
+"lat": 32.90003,
+"lon": 132.49062
+},
+{
+"id": "pref-38-w",
+"layer": "pref",
+"dir": "w",
+"name": "愛媛県の最西端",
+"pref": "愛媛県",
+"city": "伊方町",
+"lat": 33.34529,
+"lon": 132.01628
+},
+{
+"id": "pref-39-n",
+"layer": "pref",
+"dir": "n",
+"name": "高知県の最北端",
+"pref": "高知県",
+"city": "大豊町",
+"lat": 33.88303,
+"lon": 133.64407
+},
+{
+"id": "pref-39-e",
+"layer": "pref",
+"dir": "e",
+"name": "高知県の最東端",
+"pref": "高知県",
+"city": "東洋町",
+"lat": 33.55283,
+"lon": 134.30634
+},
+{
+"id": "pref-39-s",
+"layer": "pref",
+"dir": "s",
+"name": "高知県の最南端",
+"pref": "高知県",
+"city": "土佐清水市",
+"lat": 32.72171,
+"lon": 133.00522
+},
+{
+"id": "pref-39-w",
+"layer": "pref",
+"dir": "w",
+"name": "高知県の最西端",
+"pref": "高知県",
+"city": "四万十市",
+"lat": 33.16929,
+"lon": 132.61486
+},
+{
+"id": "pref-40-n",
+"layer": "pref",
+"dir": "n",
+"name": "福岡県の最北端",
+"pref": "福岡県",
+"city": "北九州市",
+"lat": 33.96988,
+"lon": 131.00216
+},
+{
+"id": "pref-40-e",
+"layer": "pref",
+"dir": "e",
+"name": "福岡県の最東端",
+"pref": "福岡県",
+"city": "上毛町",
+"lat": 33.55803,
+"lon": 131.19057
+},
+{
+"id": "pref-40-s",
+"layer": "pref",
+"dir": "s",
+"name": "福岡県の最南端",
+"pref": "福岡県",
+"city": "大牟田市",
+"lat": 33.00002,
+"lon": 130.39672
+},
+{
+"id": "pref-40-w",
+"layer": "pref",
+"dir": "w",
+"name": "福岡県の最西端",
+"pref": "福岡県",
+"city": "糸島市",
+"lat": 33.47001,
+"lon": 130.03903
+},
+{
+"id": "pref-41-n",
+"layer": "pref",
+"dir": "n",
+"name": "佐賀県の最北端",
+"pref": "佐賀県",
+"city": "唐津市",
+"lat": 33.55641,
+"lon": 129.85093
+},
+{
+"id": "pref-41-e",
+"layer": "pref",
+"dir": "e",
+"name": "佐賀県の最東端",
+"pref": "佐賀県",
+"city": "鳥栖市",
+"lat": 33.37088,
+"lon": 130.5421
+},
+{
+"id": "pref-41-s",
+"layer": "pref",
+"dir": "s",
+"name": "佐賀県の最南端",
+"pref": "佐賀県",
+"city": "太良町",
+"lat": 32.95651,
+"lon": 130.21031
+},
+{
+"id": "pref-41-w",
+"layer": "pref",
+"dir": "w",
+"name": "佐賀県の最西端",
+"pref": "佐賀県",
+"city": "伊万里市",
+"lat": 33.29085,
+"lon": 129.75897
+},
+{
+"id": "pref-42-n",
+"layer": "pref",
+"dir": "n",
+"name": "長崎県の最北端",
+"pref": "長崎県",
+"city": "松浦市",
+"lat": 33.39932,
+"lon": 129.67099
+},
+{
+"id": "pref-42-e",
+"layer": "pref",
+"dir": "e",
+"name": "長崎県の最東端",
+"pref": "長崎県",
+"city": "島原市",
+"lat": 32.77876,
+"lon": 130.38101
+},
+{
+"id": "pref-42-s",
+"layer": "pref",
+"dir": "s",
+"name": "長崎県の最南端",
+"pref": "長崎県",
+"city": "長崎市",
+"lat": 32.56927,
+"lon": 129.73958
+},
+{
+"id": "pref-42-w",
+"layer": "pref",
+"dir": "w",
+"name": "長崎県の最西端",
+"pref": "長崎県",
+"city": "佐世保市",
+"lat": 33.2176,
+"lon": 129.55251
+},
+{
+"id": "pref-43-n",
+"layer": "pref",
+"dir": "n",
+"name": "熊本県の最北端",
+"pref": "熊本県",
+"city": "小国町",
+"lat": 33.19512,
+"lon": 131.06035
+},
+{
+"id": "pref-43-e",
+"layer": "pref",
+"dir": "e",
+"name": "熊本県の最東端",
+"pref": "熊本県",
+"city": "高森町",
+"lat": 32.83301,
+"lon": 131.3295
+},
+{
+"id": "pref-43-s",
+"layer": "pref",
+"dir": "s",
+"name": "熊本県の最南端",
+"pref": "熊本県",
+"city": "人吉市",
+"lat": 32.09492,
+"lon": 130.8208
+},
+{
+"id": "pref-43-w",
+"layer": "pref",
+"dir": "w",
+"name": "熊本県の最西端",
+"pref": "熊本県",
+"city": "水俣市",
+"lat": 32.18081,
+"lon": 130.36
+},
+{
+"id": "pref-44-n",
+"layer": "pref",
+"dir": "n",
+"name": "大分県の最北端",
+"pref": "大分県",
+"city": "国東市",
+"lat": 33.69259,
+"lon": 131.58548
+},
+{
+"id": "pref-44-e",
+"layer": "pref",
+"dir": "e",
+"name": "大分県の最東端",
+"pref": "大分県",
+"city": "佐伯市",
+"lat": 32.93288,
+"lon": 132.08532
+},
+{
+"id": "pref-44-s",
+"layer": "pref",
+"dir": "s",
+"name": "大分県の最南端",
+"pref": "大分県",
+"city": "佐伯市",
+"lat": 32.73593,
+"lon": 131.84701
+},
+{
+"id": "pref-44-w",
+"layer": "pref",
+"dir": "w",
+"name": "大分県の最西端",
+"pref": "大分県",
+"city": "日田市",
+"lat": 33.25105,
+"lon": 130.82475
+},
+{
+"id": "pref-45-n",
+"layer": "pref",
+"dir": "n",
+"name": "宮崎県の最北端",
+"pref": "宮崎県",
+"city": "延岡市",
+"lat": 32.83859,
+"lon": 131.76827
+},
+{
+"id": "pref-45-e",
+"layer": "pref",
+"dir": "e",
+"name": "宮崎県の最東端",
+"pref": "宮崎県",
+"city": "延岡市",
+"lat": 32.74587,
+"lon": 131.88571
+},
+{
+"id": "pref-45-s",
+"layer": "pref",
+"dir": "s",
+"name": "宮崎県の最南端",
+"pref": "宮崎県",
+"city": "串間市",
+"lat": 31.3609,
+"lon": 131.33654
+},
+{
+"id": "pref-45-w",
+"layer": "pref",
+"dir": "w",
+"name": "宮崎県の最西端",
+"pref": "宮崎県",
+"city": "えびの市",
+"lat": 32.05855,
+"lon": 130.70338
+},
+{
+"id": "pref-46-n",
+"layer": "pref",
+"dir": "n",
+"name": "鹿児島県の最北端",
+"pref": "鹿児島県",
+"city": "伊佐市",
+"lat": 32.1875,
+"lon": 130.60323
+},
+{
+"id": "pref-46-e",
+"layer": "pref",
+"dir": "e",
+"name": "鹿児島県の最東端",
+"pref": "鹿児島県",
+"city": "志布志市",
+"lat": 31.57995,
+"lon": 131.20545
+},
+{
+"id": "pref-46-s",
+"layer": "pref",
+"dir": "s",
+"name": "鹿児島県の最南端",
+"pref": "鹿児島県",
+"city": "南大隅町",
+"lat": 30.99427,
+"lon": 130.66047
+},
+{
+"id": "pref-46-w",
+"layer": "pref",
+"dir": "w",
+"name": "鹿児島県の最西端",
+"pref": "鹿児島県",
+"city": "南さつま市",
+"lat": 31.41296,
+"lon": 130.1066
+},
+{
+"id": "pref-47-n",
+"layer": "pref",
+"dir": "n",
+"name": "沖縄県の最北端",
+"pref": "沖縄県",
+"city": "国頭村",
+"lat": 26.87536,
+"lon": 128.25829
+},
+{
+"id": "pref-47-e",
+"layer": "pref",
+"dir": "e",
+"name": "沖縄県の最東端",
+"pref": "沖縄県",
+"city": "国頭村",
+"lat": 26.75311,
+"lon": 128.3271
+},
+{
+"id": "pref-47-s",
+"layer": "pref",
+"dir": "s",
+"name": "沖縄県の最南端",
+"pref": "沖縄県",
+"city": "糸満市",
+"lat": 26.07456,
+"lon": 127.6774
+},
+{
+"id": "pref-47-w",
+"layer": "pref",
+"dir": "w",
+"name": "沖縄県の最西端",
+"pref": "沖縄県",
+"city": "那覇市",
+"lat": 26.20618,
+"lon": 127.63046
+}
+]
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAFAF7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Quiltrip">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="styles.css">
+<title>Quiltrip</title>
+</head>
+<body>
+<div id="view"></div>
+<nav class="tabbar">
+  <button data-go="#/map">地図</button>
+  <button data-go="#/trips">旅</button>
+  <button data-go="#/home">あしあと</button>
+</nav>
+<div id="sheet" class="sheet" hidden><div class="sheet-body"></div></div>
+<div id="toast" class="toast" hidden></div>
+<div id="busy" class="busy" hidden><div>計算しています…</div></div>
+<input id="file-gpx" type="file" multiple hidden>
+<input id="file-backup" type="file" hidden>
+<script src="vendor/maplibre-gl.js"></script>
+<script src="vendor/pmtiles.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
