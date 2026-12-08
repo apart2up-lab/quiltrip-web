@@ -42,5 +42,8 @@
 ```
 node tools/serve.mjs 8080   → http://localhost:8080/
 ```
-iPhone で試すには https の公開が要る(Service Worker とホーム画面への追加のため)。**公開先はまだ決めていない**(GitHub Pages・Cloudflare Pages など。静的なファイルだけなのでどこでも置ける)。
+## 公開(2026-12-08)
+- **https://apart2up-lab.github.io/quiltrip-web/**(GitHub Pages。リポジトリ apart2up-lab/quiltrip-web、公開。main の / をそのまま出す)。
+- 更新は main に push するだけ(1分ほどで反映)。中身を変えたら `sw.js` の VERSION を上げる(上げないと、開いたことのある端末は古い部品のまま)。
+- 公開版で、読み込み・得点(266点)・通信なしでの起動を確かめた(Chrome)。
 **本物の iPhone(Safari)ではまだ試していない**(2026-12-08 は Chrome を iPhone の大きさにして試した)。
